@@ -19,9 +19,8 @@
 4. **Read the result**  
    - **Storyline mode** shows a **caption** for the strip, your **uploaded manual photo** as the main visual anchor, and:  
      - **Step-by-step narrator lines** — what happens in the comic in order (stuck beat, then fix), in your language, tied to the model’s panel scenes and dialogue.  
-     - **Why this thought process works** — an in-depth narration of the comic strip.  
+     - **Why this thought process works** — a narration of the comic strip in word describing what is happening in the comic strip.  
      - If refinement does not return usable copy, you may see the raw **two-panel storyboard** text (scene + dialogue) instead.  
-   - **Stuck mode** shows **concrete instructions** plus an optional **“Why should I do this?”** explanation per item.
 
 Without an uploaded image, you can still try the bundled demo images by mentioning **Step 1** or **Step 2** in your query (see project images `step1stuck.jpeg` / `step2.jpeg`).
 
