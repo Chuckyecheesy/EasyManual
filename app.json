@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "instructionmanual",
+    "name": "EasyManual",
     "slug": "instructionmanual",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -24,6 +24,15 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app accesses your photos to let you create instruction steps with images."
+        }
+      ],
+      "expo-asset"
+    ]
   }
 }
